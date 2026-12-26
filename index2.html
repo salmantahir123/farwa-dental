@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noor Dental Clinic, Johar Town (Demo)</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfdfc;--tint:#e6f1ee;--ink:#173b38;--brand:#1f6f66;--on:#fff;--pop:#f4c9b8;--popink:#173b38;--line:#cfe2dd;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f2422;--tint:#16332f;--ink:#e8f3f0;--brand:#7fcfc2;--on:#0f2422;--line:#2b514b;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 Figtree,Arial,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:80px}
+h1,h2,h3,.logo{font-family:Fraunces,Georgia,serif;line-height:1.1}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-top:18px;padding-bottom:18px}
+.logo{font-size:1.3rem;font-weight:600}
+a{color:var(--brand)}
+nav a{color:var(--ink);text-decoration:none;margin-right:18px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:36px;align-items:center;padding-top:36px;padding-bottom:64px}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:600;letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:24px}
+.hero p{margin-top:18px;max-width:42ch;font-size:1.15rem}
+.picker{background:var(--tint);padding:26px;border-radius:28px 28px 28px 4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 22px}
+button{font:600 1rem Figtree,Arial,sans-serif;padding:10px 16px;border-radius:30px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--pop);border-color:var(--pop);color:var(--popink)}
+.btn{display:block;text-align:center;background:var(--brand);color:var(--on);padding:14px 24px;border-radius:40px;font-weight:600;text-decoration:none}
+.band{background:var(--tint);padding:64px 0}
+section.wrap{padding-top:64px;padding-bottom:64px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px 32px;padding:20px 0;border-top:1px solid var(--line)}
+ol{padding-left:22px}
+li{margin-bottom:12px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:48px}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{font-weight:600;cursor:pointer}
+.float{position:fixed;right:16px;bottom:16px;box-shadow:0 6px 20px #0004}
+footer{padding-top:24px;padding-bottom:24px;font-size:.9rem}
+.photo{position:relative;overflow:hidden;background:var(--tint);border-radius:200px 200px 24px 24px;aspect-ratio:4/5;max-width:420px;width:100%;margin:auto}
+.photo svg,.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.gallery .photo{aspect-ratio:4/3;border-radius:24px}
+.picker{box-shadow:0 14px 40px #0b3b3514;margin-top:28px;border-radius:24px}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="logo">Noor Dental Clinic</div>
+  <nav><a href="#services">Services</a><a href="#doctor">Doctor</a><a href="#visit">Timings</a></nav>
+</header>
+<div class="wrap hero">
+  <div>
+    <h1>Care that helps you smile with ease.</h1>
+    <p>Family dental care in Johar Town, Lahore. Evening appointments, Monday to Saturday.</p>
+  <div class="picker">
+    <h3>What do you need help with?</h3>
+    <div class="chips">
+      <button aria-pressed="true">A check-up</button>
+      <button aria-pressed="false">Tooth pain</button>
+      <button aria-pressed="false">Cleaning</button>
+      <button aria-pressed="false">A broken tooth</button>
+      <button aria-pressed="false">Braces</button>
+    </div>
+    <a class="btn" data-wa>Book on WhatsApp</a>
+  </div>
+  </div>
+  <div class="photo"><svg viewBox="0 0 100 100" fill="none" stroke="var(--brand)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="50" cy="50" r="24"/><path d="M39 56q11 11 22 0M41 43h1M58 43h1"/></svg><img src="https://images.pexels.com/photos/8669945/pexels-photo-8669945.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Patient smiling at the dental clinic" onerror="this.remove()"></div>
+</div>
+<div class="band" id="services"><div class="wrap">
+  <h2>What we treat</h2>
+  <div class="row"><h3>Check-up and cleaning</h3><p>An examination of teeth and gums, with removal of plaque and tartar.</p></div>
+  <div class="row"><h3>Fillings and repairs</h3><p>Tooth-coloured material for cavities, chips and small breaks.</p></div>
+  <div class="row"><h3>Root canal treatment</h3><p>Cleaning out an infected tooth so it can be kept.</p></div>
+  <div class="row"><h3>Braces</h3><p>Straightening for children and adults, planned after an examination.</p></div>
+</div></div>
+<section class="wrap"><h2>Care you can see</h2><div class="gallery"><div class="photo"><svg viewBox="0 0 100 100" fill="none" stroke="var(--brand)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="50" cy="50" r="24"/><path d="M39 56q11 11 22 0M41 43h1M58 43h1"/></svg><img src="https://images.pexels.com/photos/3952127/pexels-photo-3952127.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Dentist showing a patient a plan on a tablet" onerror="this.remove()"></div><div class="photo"><svg viewBox="0 0 100 100" fill="none" stroke="var(--brand)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M25 38l10 24h32l10-8M51 62v14M38 76h26M66 30l8 6"/></svg><img src="https://images.pexels.com/photos/3845806/pexels-photo-3845806.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Dentist examining a patient" onerror="this.remove()"></div><div class="photo"><svg viewBox="0 0 100 100" fill="none" stroke="var(--brand)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M35 32c8-5 10 2 15 2s7-7 15-2c9 7 3 20 0 26-3 8-3 18-8 18-4 0-3-14-7-14s-3 14-7 14c-5 0-5-10-8-18-3-6-9-19 0-26z"/></svg><img src="https://images.pexels.com/photos/4269681/pexels-photo-4269681.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Dentist demonstrating with a teeth model" onerror="this.remove()"></div></div></section>
+<section class="wrap two">
+  <div>
+    <h2>Your first visit</h2>
+    <ol>
+      <li>Send a WhatsApp message and agree on a time.</li>
+      <li>The dentist examines you and explains the problem.</li>
+      <li>You hear the options and fees before treatment starts.</li>
+    </ol>
+  </div>
+  <div id="doctor">
+    <h2>Your dentist</h2>
+    <div class="photo"><svg viewBox="0 0 100 100" fill="none" stroke="var(--brand)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="50" cy="50" r="24"/><path d="M39 56q11 11 22 0M41 43h1M58 43h1"/></svg><img src="doctor.jpg" alt="Our dentist" onerror="this.remove()"></div>
+    <p><strong>Dr. [Name], BDS</strong></p>
+    <p>Add the doctor’s photo, experience and training here.</p>
+  </div>
+</section>
+<div class="band" id="visit"><div class="wrap two">
+  <div>
+    <h2>Visit us</h2>
+    <p><strong>Monday to Saturday:</strong> 4 pm to 9 pm<br><strong>Sunday:</strong> closed</p>
+    <p>Johar Town, Lahore (add the full address)</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Johar+Town+Lahore" target="_blank" rel="noopener">Open in Google Maps</a></p>
+  </div>
+  <div>
+    <h2>Common questions</h2>
+    <details><summary>Do I need an appointment?</summary><p>Booking ahead is best, so you wait less.</p></details>
+    <details><summary>How much will treatment cost?</summary><p>It depends on the tooth. You are told the fee after the examination.</p></details>
+    <details><summary>Can I bring my child?</summary><p>Yes, children are welcome.</p></details>
+  </div>
+</div></div>
+<footer class="wrap">Demo website. The clinic and its details are made up. Sample photos from Pexels.</footer>
+<a class="btn float" data-wa>WhatsApp us</a>
+<script>
+// Change to the clinic's number: 92 then the number without the first 0
+const PHONE = "920000000000";
+const links = document.querySelectorAll("[data-wa]");
+const chips = document.querySelectorAll(".chips button");
+function setLinks(need) {
+  const msg = "Assalam o Alaikum, I want to book an appointment for: " + need;
+  links.forEach(a => {
+    a.href = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(msg);
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
+}
+chips.forEach(b => b.addEventListener("click", () => {
+  chips.forEach(c => c.setAttribute("aria-pressed", c === b));
+  setLinks(b.textContent);
+}));
+setLinks("A check-up");
+</script>
+</body>
+</html>
